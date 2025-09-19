@@ -1,4 +1,4 @@
-#🎲 Random Choice Picker
+🎲 Random Choice Picker
 A sleek and interactive web application that helps you make decisions by randomly selecting from your list of choices. Built with vanilla JavaScript for optimal performance and simplicity.
 ✨ Features
 
