@@ -42,14 +42,6 @@ HTML5 - Semantic structure
 CSS3 - Modern styling with animations
 Vanilla JavaScript (ES6+) - Clean, efficient logic
 
-Project Structure
-random-choice-picker/
-├── index.html          # Main HTML structure
-├── style.css           # Styling and animations
-├── script.js           # Core functionality
-├── README.md          # Project documentation
-└── assets/            # Images and media (optional)
-Key Features Implementation
 
 Animation System: CSS transitions combined with JavaScript timing
 Input Validation: Handles empty inputs and whitespace gracefully
